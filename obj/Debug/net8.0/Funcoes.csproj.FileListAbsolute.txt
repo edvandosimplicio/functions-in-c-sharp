@@ -1,0 +1,14 @@
+C:\ProjetosDotNet\Funcoes\bin\Debug\net8.0\Funcoes.exe
+C:\ProjetosDotNet\Funcoes\bin\Debug\net8.0\Funcoes.deps.json
+C:\ProjetosDotNet\Funcoes\bin\Debug\net8.0\Funcoes.runtimeconfig.json
+C:\ProjetosDotNet\Funcoes\bin\Debug\net8.0\Funcoes.dll
+C:\ProjetosDotNet\Funcoes\bin\Debug\net8.0\Funcoes.pdb
+C:\ProjetosDotNet\Funcoes\obj\Debug\net8.0\Funcoes.GeneratedMSBuildEditorConfig.editorconfig
+C:\ProjetosDotNet\Funcoes\obj\Debug\net8.0\Funcoes.AssemblyInfoInputs.cache
+C:\ProjetosDotNet\Funcoes\obj\Debug\net8.0\Funcoes.AssemblyInfo.cs
+C:\ProjetosDotNet\Funcoes\obj\Debug\net8.0\Funcoes.csproj.CoreCompileInputs.cache
+C:\ProjetosDotNet\Funcoes\obj\Debug\net8.0\Funcoes.dll
+C:\ProjetosDotNet\Funcoes\obj\Debug\net8.0\refint\Funcoes.dll
+C:\ProjetosDotNet\Funcoes\obj\Debug\net8.0\Funcoes.pdb
+C:\ProjetosDotNet\Funcoes\obj\Debug\net8.0\Funcoes.genruntimeconfig.cache
+C:\ProjetosDotNet\Funcoes\obj\Debug\net8.0\ref\Funcoes.dll
